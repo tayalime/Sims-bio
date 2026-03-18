@@ -1,0 +1,29 @@
+/* --- ОБНОВЛЕННЫЙ СТИЛЬ РУКИ С ДОСЬЕ (С КАРТИНКОЙ) --- */
+    .hand-with-dossier {
+      width: 100vw; /* Растягиваем на всю ширину */
+      height: 100vh; /* Растягиваем на всю высоту */
+      
+      /* Подключаем твое изображение */
+      background-image: url('intro_hand.jpg'); /* Укажи точный путь к файлу */
+      background-size: cover; /* Картинка полностью закрывает экран */
+      background-position: center; /* Центрируем изображение */
+      background-repeat: no-repeat;
+      
+      border: none; /* Убираем старую границу */
+      box-shadow: none; /* Убираем старую тень */
+      
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end; /* Текст (если он есть в HTML) сдвигаем вниз */
+      align-items: center;
+      cursor: pointer;
+      
+      /* Анимация при наведении (можно оставить или убрать) */
+      transition: transform 0.3s ease;
+    }
+
+    /* Поскольку на картинке уже есть текст, старый текст из HTML можно скрыть */
+    .hand-with-dossier h2,
+    .hand-with-dossier p {
+      display: none;
+    }
